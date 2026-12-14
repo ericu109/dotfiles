@@ -25,13 +25,13 @@ vim.g.netrw_browse_split = 4
 vim.o.undofile = true
 vim.o.undodir = vim.fn.expand('~') .. '/.nvim/undo/'
 
-vim.o.incsearch = true -- Highlight search results as you're typing
+vim.o.incsearch = true     -- Highlight search results as you're typing
 vim.o.termguicolors = true -- Enables gui colors in the terminal
-vim.o.swapfile = false -- turns off swap files when leaving vim without saving
-vim.o.backup = false -- turns off backup files before overwriting
+vim.o.swapfile = false     -- turns off swap files when leaving vim without saving
+vim.o.backup = false       -- turns off backup files before overwriting
 vim.o.writebackup = false
-vim.o.updatetime = 50 -- 50ms for cursor hold event / swap-file save, if it was enabled
-vim.o.cmdheight = 2 -- gives to lines for commandline at bottom
+vim.o.updatetime = 50      -- 50ms for cursor hold event / swap-file save, if it was enabled
+vim.o.cmdheight = 2        -- gives to lines for commandline at bottom
 
 -- Show normally not visible characters as visible
 vim.opt.listchars = {
@@ -48,8 +48,8 @@ vim.o.spelloptions = 'camel'
 vim.o.scrolloff = 9999
 
 -- Always show the sign column, otherwise it could shift text each time diagnostics appear or are resolved
-vim.o.signcolumn = 'yes'
+vim.o.signcolumn = 'yes:2'
 
 vim.opt.shortmess:append('c')
 
-vim.opt.completeopt = {'menuone', 'noselect'}
+vim.opt.completeopt = { 'menuone', 'noselect' }
