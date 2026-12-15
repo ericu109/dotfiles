@@ -159,9 +159,11 @@ require('packer').startup(function(use)
         on_attach                    = function(bufnr)
           local gitsigns = require('gitsigns')
 
-          vim.api.nvim_set_hl(0, "GitSignsAdd", { fg = '#96f391' })
-          vim.api.nvim_set_hl(0, "GitSignsChange", { fg = '#f9b2af' })
-          vim.api.nvim_set_hl(0, "GitSignsDelete", { fg = '#ff4b48' })
+          vim.api.nvim_set_hl(0, "GitSignsAdd", { fg = '#9ece6a' })
+          vim.api.nvim_set_hl(0, "GitSignsChange", { fg = '#ff9e64' })
+          vim.api.nvim_set_hl(0, "GitSignsDelete", { fg = '#db4b4b' })
+          vim.api.nvim_set_hl(0, "GitSignsStagedAdd", { fg = '#9d7cd8' })
+          vim.api.nvim_set_hl(0, "GitSignsStagedChange", { fg = '#9d7cd8' })
 
           local function map(mode, l, r, opts)
             opts = opts or {}
